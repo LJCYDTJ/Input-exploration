@@ -1,0 +1,23 @@
+1. What does each function from the Scanner class do?
+
+- next:
+- nextLine: go to the next line
+- nextByte: go to next byte.
+- nextInt:go to next int
+- nextBoolean:go to next boolean
+- nextFloat:go to next float
+- nextDouble:go to next double
+- nextShort: go to next short
+- nextLong:go to next long
+
+2. Think about a use-case for the following functions:
+
+You may enter the use-case after colon or on the next line. Explain why the use-case works.
+
+a. nextInt:read inter value from user
+b. nextLine:read the line
+c. nextDouble:read the double of a line
+d. nextLong:read the long value we enter
+
+3. In your own words, why do you think Scanner offers so many different methods to get the input from the user?
+i think is to find out different variable faster, since java know what we want before we input
